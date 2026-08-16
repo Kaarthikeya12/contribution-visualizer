@@ -40,5 +40,15 @@ func main() {
 	fmt.Printf("\nTotal commits found: %d\n", len(allCommits))
 
 	dailyCommits := calculateDailyCommits(allCommits, "")
+
+	stats := calculateStatistics(dailyCommits)
+
+	fmt.Println("\nStatistics")
+	fmt.Println("==========")
+	fmt.Println("Total commits:", stats.TotalCommits)
+	fmt.Println("Active days:", stats.ActiveDays)
+	fmt.Println("Current streak:", stats.CurrentStreak)
+	fmt.Println("Longest streak:", stats.LongestStreak)
+
 	renderHeatmap(dailyCommits)
 }
