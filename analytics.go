@@ -5,10 +5,10 @@ import (
 )
 
 type Statistics struct {
-	TotalCommits  int
-	ActiveDays    int
-	CurrentStreak int
-	LongestStreak int
+	TotalCommits  int `json:"totalCommits"`
+	ActiveDays    int `json:"activeDays"`
+	CurrentStreak int `json:"currentStreak"`
+	LongestStreak int `json:"longestStreak"`
 }
 
 func calculateStatistics(daily map[string]int) Statistics {
